@@ -22,8 +22,8 @@ The current v0.1.0 development status is:
 Phase 1  - Project foundation                         COMPLETE
 Phase 2  - Architecture and scope                     COMPLETE
 Phase 3A - Domain models                              COMPLETE
-Phase 3B - Application ports and service boundary     NEXT
-Phase 3  - Domain models and application ports        IN PROGRESS
+Phase 3B - Application ports and service boundary     COMPLETE
+Phase 3  - Domain models and application ports        COMPLETE
 ```
 
 Phase 3A implements and verifies the vendor-neutral perception domain model.
@@ -451,9 +451,9 @@ The v0.1.0 roadmap is:
 
 1. Project foundation — COMPLETE
 2. Architecture and scope — COMPLETE
-3. Domain models and application ports — IN PROGRESS
+3. Domain models and application ports — COMPLETE
    - Phase 3A - Domain models — COMPLETE
-   - Phase 3B - Application ports and service boundary — NEXT
+   - Phase 3B - Application ports and service boundary — COMPLETE
 4. ROS 2 Jazzy adapter foundation
 5. Sensor discovery and inspection
 6. Camera / Image / CameraInfo
@@ -517,11 +517,12 @@ their corresponding integration and hardware-verification phases.
 The next development step is:
 
 ```text
-Phase 3B - Application ports and service boundary
+Phase 4 - ROS 2 Jazzy adapter foundation
 ```
 
-Phase 3B will define the minimal semantic application contracts required by
-later ROS 2 Jazzy adapters.
+Phase 4 will establish the ROS 2 Jazzy adapter foundation that implements
+the application ports defined in Phase 3B while preserving the existing
+vendor-neutral domain and application boundaries.
 
 It must preserve the dependency direction:
 
@@ -538,5 +539,5 @@ Domain Layer
 ROS 2 Adapter
 ```
 
-Phase 3B must not introduce ROS subscriptions, hardware access, MCP perception
+Phase 4 must not introduce ROS subscriptions, hardware access, MCP perception
 tools, device configuration, or actuation.
