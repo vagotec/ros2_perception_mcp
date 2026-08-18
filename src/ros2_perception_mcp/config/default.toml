@@ -1,0 +1,9 @@
+[runtime]
+backend = "ros2_jazzy"
+transport = "stdio"
+operation_timeout_seconds = 5.0
+
+[bounds]
+max_sample_points = 256
+max_snapshot_bytes = 1048576
+freshness_threshold_seconds = 2.0

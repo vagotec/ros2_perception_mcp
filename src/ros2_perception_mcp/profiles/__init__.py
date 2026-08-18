@@ -1,0 +1,1 @@
+"""Declarative sensor profile boundary."""
